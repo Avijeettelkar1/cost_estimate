@@ -1,0 +1,16 @@
+part_number,description,quantity,unit,material,supplier,notes
+MTR-001,3-Phase Induction Motor 7.5kW,2,pcs,Steel/Copper,Siemens,Drive motor for conveyor
+BRG-002,Deep Groove Ball Bearing 6205,8,pcs,Steel,SKF,
+SEN-003,Pt100 Temperature Sensor,4,pcs,Stainless Steel,Endress+Hauser,Food-grade probe
+VLV-004,Pneumatic Solenoid Valve 24VDC,6,pcs,Aluminum,Festo,
+CBL-005,Shielded Cable 4-core 1.5mm 50m,3,rolls,Copper/PVC,,
+PLC-006,Siemens S7-1200 CPU Module,1,pcs,Electronic Components,Siemens,
+PCB-007,Custom Control PCB,5,pcs,FR4/Copper,,Requires conformal coating
+ALU-008,Aluminum Profile 40x40 3m,12,pcs,Aluminum 6063-T5,,
+STL-009,Laser-Cut Steel Bracket 4mm,24,pcs,S235 Steel,,
+GBX-010,Worm Gearbox 1:30 Ratio,2,pcs,Cast Iron/Steel,SEW-Eurodrive,
+HYD-011,Hydraulic Cylinder 63mm bore 200mm stroke,1,pcs,Hardened Steel,,
+FLT-012,HEPA Filter Panel 600x600,4,pcs,Fiberglass,,Replace every 6 months
+PSU-013,24VDC Power Supply 10A,2,pcs,Electronic Components,Phoenix Contact,
+CNC-014,CNC-Machined Stainless Shaft 32mm dia,1,pcs,316L Stainless Steel,,Tolerance h6
+FAN-015,EC Fan 200mm 230V,3,pcs,Plastic/Steel,ebm-papst,Energy-efficient

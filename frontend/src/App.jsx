@@ -50,7 +50,8 @@ export default function App() {
     formData.append('api_key', currentKey.trim())
 
     try {
-      const res = await fetch('/api/analyze', { method: 'POST', body: formData })
+      const base = import.meta.env.VITE_API_URL || ''
+      const res = await fetch(`${base}/api/analyze`, { method: 'POST', body: formData })
       if (!res.ok) {
         const err = await res.json()
         throw new Error(err.detail || 'Analysis failed')
